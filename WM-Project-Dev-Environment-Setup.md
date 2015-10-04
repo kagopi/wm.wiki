@@ -5,7 +5,8 @@
      3. Connect to GitHub as yourself 
      4. Pulling Repository/Latest code from GitHub
      5. Pushing/Committing your changes to GitHub 
-     6. Creating New Docker Images from Base Ubuntu Image (Admin Feature/Use with Caution)
+     6. Creating New Docker Images from Base Ubuntu Image (Admin Feature,
+        Use with Caution)
 
 ### 1. Installing Docker Client on Windows or Linux Environment
 
