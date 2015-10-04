@@ -4,7 +4,7 @@
      2. Pulling the Docker Image from Docker Hub 
      3. Connect to GitHub as yourself 
      4. Pulling Repository/Latest code from GitHub
-     5. Pushing your changes to GitHub 
+     5. Pushing/Committing your changes to GitHub 
 
 ### 1. Installing Docker Client on Windows or Linux Environment
 
@@ -23,3 +23,4 @@ Once you pull the repository onto your local container, you could configure the 
 your remote server is by issuing these commands below. This creates an alias called "wmrepo".
 ![Setup the GitHub Remote Repository Alias Name](https://cloud.githubusercontent.com/assets/14937992/10267967/f2857810-6ac6-11e5-9a69-aaa1b5a42aa5.png)
 
+### Pushing/Committing your changes to GitHub 
