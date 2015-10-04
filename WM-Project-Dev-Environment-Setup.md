@@ -19,3 +19,7 @@
 
 ![Session Screen Shot Pulling GitHub Code from Repo Into the Container](https://cloud.githubusercontent.com/assets/14937992/10267895/f683fdb8-6ac3-11e5-944b-590e556c9e99.png)
 
+Once you pull the repository onto your local container, you could configure the git to know where
+your remote server is by issuing these commands below:
+![Setup the GitHub Remote Repository Alias Name](https://cloud.githubusercontent.com/assets/14937992/10267967/f2857810-6ac6-11e5-9a69-aaa1b5a42aa5.png)
+
