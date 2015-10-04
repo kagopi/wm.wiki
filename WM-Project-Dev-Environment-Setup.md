@@ -24,5 +24,5 @@ your remote server is by issuing these commands below. This creates an alias cal
 ![Setup the GitHub Remote Repository Alias Name](https://cloud.githubusercontent.com/assets/14937992/10267967/f2857810-6ac6-11e5-9a69-aaa1b5a42aa5.png)
 
 ### 5. Pushing/Committing your changes to GitHub 
-
-[Session showing GitHub Commit & Code coming into GitHub Repo] is included below (https://cloud.githubusercontent.com/assets/14937992/10268059/798bb1a0-6aca-11e5-80b9-3700254d079d.png)
+Session showing GitHub Commit & Code coming into GitHub Repo is included below.
+![Session Screenshot with Comments](https://cloud.githubusercontent.com/assets/14937992/10268059/798bb1a0-6aca-11e5-80b9-3700254d079d.png)
