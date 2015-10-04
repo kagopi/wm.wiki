@@ -1,5 +1,3 @@
-ToDo / Work-In-Progress
-
 ## Configuring the WM Project Development Environment 
 
      1. Installing Docker Client on Windows or Linux Environment
