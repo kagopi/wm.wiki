@@ -27,3 +27,6 @@ your remote server is by issuing these commands below. This creates an alias cal
 ### 5. Pushing/Committing your changes to GitHub 
 Session showing GitHub Commit & Code coming into GitHub Repo is included below.
 ![Session Screenshot with Comments](https://cloud.githubusercontent.com/assets/14937992/10268059/798bb1a0-6aca-11e5-80b9-3700254d079d.png)
+
+### 6. Creating New Docker Images from Base Ubuntu Image (Admin Feature/Use with Caution)
+![Creating a Docker Image from a Base Image Screenshot](https://cloud.githubusercontent.com/assets/14937992/10268171/3b8f572c-6ace-11e5-8939-b8959ac22008.png)
